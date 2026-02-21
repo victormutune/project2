@@ -1,0 +1,206 @@
+{
+  "animation_json": {
+    "files": [
+      {
+        "url": "assets/animations.json",
+        "type": "animation",
+        "key": "animations"
+      }
+    ]
+  },
+  "fonts": {
+    "files": [
+      {
+        "url": "assets/fronts/supercell-magic_0.ttf",
+        "type": "font",
+        "key": "SupercellMagic",
+        "fontType": "opentype"
+      }
+    ]
+  },
+  "symbols": {
+    "files": [
+      {
+        "type": "image",
+        "key": "symbol_trophy",
+        "url": "https://cdn-game-mcp.gambo.ai/96b94036-1be2-4860-9020-d4fb4e627e41/uploads/96b94036-1be2-4860-9020-d4fb4e627e41.png"
+      },
+      {
+        "type": "image",
+        "key": "symbol_football",
+        "url": "https://cdn-game-mcp.gambo.ai/c1b7eae8-45f1-49d1-92ba-1f58b5ed2666/uploads/c1b7eae8-45f1-49d1-92ba-1f58b5ed2666.png"
+      },
+      {
+        "type": "image",
+        "key": "symbol_captain_band",
+        "url": "https://cdn-game-mcp.gambo.ai/44b9bb62-2177-41f7-be06-e6bacf6dda21/uploads/44b9bb62-2177-41f7-be06-e6bacf6dda21.png"
+      },
+      {
+        "type": "image",
+        "key": "symbol_yellow_card",
+        "url": "https://cdn-game-mcp.gambo.ai/fb31718c-4bb1-4616-a1bc-857abe7cb743/uploads/fb31718c-4bb1-4616-a1bc-857abe7cb743.png"
+      },
+      {
+        "type": "image",
+        "key": "symbol_boot",
+        "url": "https://cdn-game-mcp.gambo.ai/5185f23c-d174-4db4-b611-cb370a32872a/uploads/5185f23c-d174-4db4-b611-cb370a32872a.png"
+      },
+      {
+        "type": "image",
+        "key": "symbol_whistle",
+        "url": "https://cdn-game-mcp.gambo.ai/829d3398-df45-4c8a-bf05-8d7e0d933921/uploads/829d3398-df45-4c8a-bf05-8d7e0d933921.png"
+      },
+      {
+        "type": "image",
+        "key": "symbol_flag",
+        "url": "https://cdn-game-mcp.gambo.ai/8e49f32c-f1b4-458c-855a-d5e2ad4ead48/uploads/8e49f32c-f1b4-458c-855a-d5e2ad4ead48.png"
+      },
+      {
+        "type": "image",
+        "key": "symbol_A",
+        "url": "https://cdn-game-mcp.gambo.ai/ff8a2dde-5cd5-4e16-97ee-58c7a3b4c908/uploads/ff8a2dde-5cd5-4e16-97ee-58c7a3b4c908.png"
+      },
+      {
+        "type": "image",
+        "key": "symbol_K",
+        "url": "https://cdn-game-mcp.gambo.ai/ded149bc-e07f-4269-9b70-5331decb7de4/uploads/ded149bc-e07f-4269-9b70-5331decb7de4.png"
+      },
+      {
+        "type": "image",
+        "key": "symbol_Q",
+        "url": "https://cdn-game-mcp.gambo.ai/b0ad51ef-7e8d-4dfd-b69f-6c672161e82a/uploads/b0ad51ef-7e8d-4dfd-b69f-6c672161e82a.png"
+      },
+      {
+        "type": "image",
+        "key": "symbol_J",
+        "url": "https://cdn-game-mcp.gambo.ai/d59501b4-0f52-4622-8a53-c44b04b911d0/uploads/d59501b4-0f52-4622-8a53-c44b04b911d0.png"
+      }
+    ]
+  },
+  "footballer_animations": {
+    "files": [
+      {
+        "type": "image",
+        "key": "footballer_idle_frame1",
+        "url": "https://cdn-game-mcp.gambo.ai/73aa7303-db08-49ea-8866-5b71c82cfc0b/animations/footballer_front_idle_R/frame_1.png"
+      },
+      {
+        "type": "image",
+        "key": "footballer_idle_frame2",
+        "url": "https://cdn-game-mcp.gambo.ai/64f2d65e-7ebc-4b31-b951-a45245fe7fda/animations/footballer_front_idle_R/frame_2.png"
+      },
+      {
+        "type": "image",
+        "key": "footballer_celebrate_frame1",
+        "url": "https://cdn-game-mcp.gambo.ai/427f6cbf-87be-469b-84c8-cac1e36c3a07/animations/footballer_front_celebrate_R/frame_1.png"
+      },
+      {
+        "type": "image",
+        "key": "footballer_celebrate_frame2",
+        "url": "https://cdn-game-mcp.gambo.ai/427f6cbf-87be-469b-84c8-cac1e36c3a07/animations/footballer_front_celebrate_R/frame_2.png"
+      }
+    ]
+  },
+  "mascot_images": {
+    "files": [
+      {
+        "type": "image",
+        "key": "eagle_mascot",
+        "url": "https://cdn-game-mcp.gambo.ai/491d1314-ed0c-4039-bcc3-18821c8263ec/images/eagle_mascot.png"
+      }
+    ]
+  },
+
+  "ui_images": {
+    "files": [
+      {
+        "type": "image",
+        "key": "slot_game_title",
+        "url": "https://cdn-game-mcp.gambo.ai/690893c1-2bbb-48fe-b37f-2c9afda9c077/images/slot_game_title.png"
+      },
+      {
+        "type": "image",
+        "key": "slot_background",
+        "url": "https://cdn-game-mcp.gambo.ai/b67e2a43-b589-48ab-a36f-c53adaa0deeb/images/football_background.png"
+      },
+      {
+        "type": "image",
+        "key": "slot_frame",
+        "url": "https://cdn-game-mcp.gambo.ai/e35e4c88-f0e4-4c58-9a1f-fab25f7a7ae3/images/football_slot_frame.png"
+      },
+      {
+        "type": "image",
+        "key": "spin_button",
+        "url": "https://cdn-game-mcp.gambo.ai/d651eb32-9311-4ea5-9591-cba94d5c98b6/images/spin_button.png"
+      },
+      {
+        "type": "image",
+        "key": "win_frame",
+        "url": "https://cdn-game-mcp.gambo.ai/0765b2fa-fa50-464d-a869-84280d3e7d63/images/win_frame.png"
+      }
+    ]
+  },
+  "sound_effects": {
+    "files": [
+      {
+        "type": "audio",
+        "key": "spin_start",
+        "url": "https://cdn-game-mcp.gambo.ai/89182fca-7924-4033-a992-34d1e0d7392e/sound_effects/spin_start.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "spin_stop",
+        "url": "https://cdn-game-mcp.gambo.ai/6d7f39e2-46c2-4c72-9042-02be872410eb/sound_effects/spin_stop.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "symbol_land",
+        "url": "https://cdn-game-mcp.gambo.ai/fe9204d4-e862-4d69-b3e7-d59b935681d5/sound_effects/symbol_land.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "cluster_win",
+        "url": "https://cdn-game-mcp.gambo.ai/0b4fd1ed-5d76-4981-b486-7178bc1e5e93/sound_effects/cluster_win.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "symbol_explode",
+        "url": "https://cdn-game-mcp.gambo.ai/bdbdab5f-84a6-4228-b88f-dbe644505ee8/sound_effects/symbol_explode.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "cascade_fall",
+        "url": "https://cdn-game-mcp.gambo.ai/4cd7f162-bdf2-4970-a2dc-5b015dabe9d5/sound_effects/cascade_fall.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "big_win",
+        "url": "https://cdn-game-mcp.gambo.ai/aa7117b8-d533-4195-9cb5-2213b5a2619d/sound_effects/big_win.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "button_click",
+        "url": "https://cdn-game-mcp.gambo.ai/84cdc1fb-2275-4b8e-8db1-424e8a208255/sound_effects/button_click.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "wood_fall",
+        "url": "https://cdn-game-mcp.gambo.ai/16ba6c46-d32b-4e1b-9fd9-a0c7e6a99e44/sound_effects/wood_fall.mp3"
+      }
+    ]
+  },
+  "background_musics": {
+    "files": [
+      {
+        "type": "audio",
+        "key": "lab_slots_bgm",
+        "url": "https://cdn-game-mcp.gambo.ai/850f00ed-5024-40fb-a784-bce54189bd67/music/lab_slots_bgm.mp3"
+      }
+    ]
+  },
+  "meta": {
+    "app": "Gambo AI",
+    "version": 1,
+    "showAllFilesInBlocks": false
+  }
+}

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>Football Slots</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #0a0a1a;
+        margin: 0;
+        padding: 0;
+      }
+
+      #game-container {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #0a0a1a;
+      }
+
+      #game-container canvas {
+        max-width: 100%;
+        max-height: 100%;
+        display: block;
+      }
+
+      /* Ensure no dark edges/padding on any display size */
+      @media screen and (max-aspect-ratio: 3/2) {
+        #game-container {
+          width: 100%;
+          height: 100%;
+        }
+      }
+
+      @media screen and (min-aspect-ratio: 3/2) {
+        #game-container {
+          width: 100%;
+          height: 100%;
+        }
+      }
+
+      /* ------------------------------------------------------------------ */
+      /* Pre-game splash — shown before Phaser initialises.                  */
+      /* Phaser creates an AudioContext on new Phaser.Game(), so we must     */
+      /* delay that call until AFTER the user has clicked (browser policy).  */
+      /* ------------------------------------------------------------------ */
+      #launch-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: #0a0a1a
+          url("https://cdn-game-mcp.gambo.ai/25dde2d6-77bb-4382-aec5-52881aaa17aa/images/slot_background.png")
+          center/cover no-repeat;
+        cursor: pointer;
+        user-select: none;
+      }
+
+      #launch-splash::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.45);
+      }
+
+      #launch-splash-content {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 48px;
+      }
+
+      #launch-splash img {
+        max-width: min(480px, 80vw);
+        filter: drop-shadow(0 0 30px rgba(74, 222, 128, 0.55))
+          drop-shadow(4px 4px 8px rgba(0, 0, 0, 0.8));
+        pointer-events: none;
+      }
+
+      #launch-btn {
+        padding: 18px 56px;
+        font-size: 22px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        color: #0a0a1a;
+        background: linear-gradient(
+          135deg,
+          #4ade80 0%,
+          #22c55e 60%,
+          #16a34a 100%
+        );
+        border: none;
+        border-radius: 50px;
+        cursor: pointer;
+        box-shadow:
+          0 0 30px rgba(74, 222, 128, 0.5),
+          0 4px 16px rgba(0, 0, 0, 0.6);
+        animation: spl-pulse 1.6s ease-in-out infinite alternate;
+        transition:
+          transform 0.1s ease,
+          box-shadow 0.1s ease;
+      }
+
+      #launch-btn:active {
+        transform: scale(0.97);
+        box-shadow: 0 0 16px rgba(74, 222, 128, 0.4);
+      }
+
+      @keyframes spl-pulse {
+        from {
+          box-shadow:
+            0 0 20px rgba(74, 222, 128, 0.4),
+            0 4px 16px rgba(0, 0, 0, 0.6);
+        }
+        to {
+          box-shadow:
+            0 0 48px rgba(74, 222, 128, 0.85),
+            0 4px 24px rgba(0, 0, 0, 0.7);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Phaser canvas lives here -->
+    <div id="game-container"></div>
+
+    <!-- Splash is shown BEFORE Phaser loads so the AudioContext is created
+         only after the user has provided a gesture (the button click). -->
+    <div id="launch-splash">
+      <div id="launch-splash-content">
+        <img
+          src="https://cdn-game-mcp.gambo.ai/690893c1-2bbb-48fe-b37f-2c9afda9c077/images/slot_game_title.png"
+          alt="Lab Slots"
+        />
+        <button id="launch-btn">▶ &nbsp;PLAY NOW</button>
+      </div>
+    </div>
+
+    <script>
+      // Wait for a real user gesture before loading Phaser.
+      // new Phaser.Game() creates an AudioContext immediately, so we must
+      // defer the entire import until after this click event fires.
+      document.getElementById("launch-btn").addEventListener(
+        "click",
+        function onLaunch() {
+          this.removeEventListener("click", onLaunch);
+
+          // Fade the splash out smoothly
+          var splash = document.getElementById("launch-splash");
+          splash.style.transition = "opacity 0.4s ease";
+          splash.style.opacity = "0";
+          splash.style.pointerEvents = "none";
+          setTimeout(function () {
+            splash.remove();
+          }, 450);
+
+          // NOW dynamically import main.ts — Phaser initialises here, safely
+          // inside a user-gesture callback, so AudioContext is allowed.
+          import("/src/main.ts");
+        },
+        { once: true },
+      );
+    </script>
+  </body>
+</html>

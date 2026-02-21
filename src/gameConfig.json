@@ -1,0 +1,70 @@
+{
+  "screenSize": {
+    "width": {
+      "value": 1152,
+      "type": "number",
+      "description": "Screen width"
+    },
+    "height": {
+      "value": 768,
+      "type": "number",
+      "description": "Screen height"
+    }
+  },
+  "debugConfig": {
+    "debug": {
+      "value": false,
+      "type": "boolean",
+      "description": "Enable debug mode"
+    }
+  },
+  "renderConfig": {
+    "pixelArt": {
+      "value": false,
+      "type": "boolean",
+      "description": "Whether to enable pixel art rendering"
+    }
+  },
+  "slotConfig": {
+    "gridCols": {
+      "value": 6,
+      "type": "number",
+      "description": "Number of columns in the slot grid"
+    },
+    "gridRows": {
+      "value": 5,
+      "type": "number",
+      "description": "Number of rows in the slot grid"
+    },
+    "symbolSize": {
+      "value": 80,
+      "type": "number",
+      "description": "Size of each symbol in pixels"
+    },
+    "minClusterSize": {
+      "value": 5,
+      "type": "number",
+      "description": "Minimum number of adjacent symbols for a win"
+    },
+    "spinDuration": {
+      "value": 1500,
+      "type": "number",
+      "description": "Duration of spin animation in milliseconds"
+    },
+    "cascadeDelay": {
+      "value": 300,
+      "type": "number",
+      "description": "Delay between cascade steps in milliseconds"
+    },
+    "defaultBet": {
+      "value": 10,
+      "type": "number",
+      "description": "Default bet amount"
+    },
+    "defaultBalance": {
+      "value": 1000,
+      "type": "number",
+      "description": "Starting balance for demo mode"
+    }
+  }
+}

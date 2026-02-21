@@ -1,0 +1,38 @@
+{
+  "anims": [
+    {
+      "key": "footballer_idle_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "footballer_idle_frame1",
+          "duration": 800
+        },
+        {
+          "key": "footballer_idle_frame2",
+          "duration": 800
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "footballer_celebrate_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "footballer_celebrate_frame1",
+          "duration": 200
+        },
+        {
+          "key": "footballer_celebrate_frame2",
+          "duration": 200
+        }
+      ],
+      "repeat": 5,
+      "originX": 0.5,
+      "originY": 0.746
+    }
+  ]
+}
